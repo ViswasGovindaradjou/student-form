@@ -1,0 +1,109 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #080809;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    width: 900px;
+    margin: 0 auto;
+    background: #f3f2f5;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+.form-section,
+.table-section {
+    margin-bottom: 25px;
+    padding: 15px 20px;
+    border-radius: 8px;
+    border: 1px solid #171010;
+    background: #fafafa;
+}
+
+.form-section h2,
+.table-section h2 {
+    text-align: center;
+    margin-top: 0;
+}
+
+
+.form-group {
+    margin: 10px 0;
+}
+
+label {
+    width: 120px;
+    display: inline-block;
+    font-weight: bold;
+}
+
+input, select {
+    padding: 8px;
+    width: 50%;
+}
+
+button {
+    padding: 10px 18px;
+    background: #091421;
+    border: none;
+    color: #fff;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+/* Table styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table, th, td {
+    border: 1px solid #777;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+.edit-btn {
+    background: #28a745;
+    border: none;
+    color: #fff;
+    padding: 6px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+.delete-btn {
+    background: #dc3545;
+    border: none;
+    color: #fff;
+    padding: 6px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.edit-btn:hover {
+    background: #1f7c31;
+}
+
+.delete-btn:hover {
+    background: #b02a37;
+}
